@@ -1,0 +1,6 @@
+{
+  "name": "VA AI",
+  "description": "VA AI - An intelligent assistant with advanced reasoning, extended thinking, real-time code and interactive document artifacts, and project workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
